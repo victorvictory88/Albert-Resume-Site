@@ -38,7 +38,7 @@ h2,.speaking-heading h3{font-family:Georgia,"Times New Roman",serif;font-style:n
 .course-nav a{border-radius:0}
 .course-nav a.active{border:0;box-shadow:inset 0 -2px #809da7;background:transparent}
 .course-nav a:hover{background:#edf4f5}
-.shore-outer{stroke:#e5edef}.shore-inner{stroke:#f4f8f9}.map-contours{stroke:#bbccd0}
+.shore-outer{stroke:#d8cebc}.shore-inner{stroke:#f4ede1}.map-contours{stroke:#b8b29f}
 .beyond{background:#304854;color:#fff;padding-top:80px;margin-top:60px}
 .beyond-top:empty{display:none}
 .speaking-showcase{margin-top:0}
@@ -84,10 +84,10 @@ footer>a:last-child{font-size:14px}
 @media(max-width:760px){.floral-home .site-header{height:75px}}
 
 /* A pale river tint for reading, with a lighter floral opening. */
-:root{--paper:#dcecf5;--reading-tint:#dcecf5;--line:#b8cfdc}
+:root{--paper:#e9e0d0;--reading-tint:#e9e0d0;--line:#c9bda9}
 body,.journey,.connect,.company-strip,footer{background:var(--reading-tint)}
-.floral-home .hero-scroll,.floral-home .hero-v2{background:#fff}
-.floral-home .hero-lettering{filter:brightness(1.18) saturate(.78)}
+.floral-home .hero-scroll,.floral-home .hero-v2{background:#e9e0d0}
+.floral-home .hero-lettering{filter:none}
 .floral-home .hero-grain{display:none}
 .hero-v2 .hero-copy{display:block;padding:16px 0;background:transparent;border:0;border-radius:0;backdrop-filter:none;text-align:center}
 .hero-v2 .hero-copy>p{font-size:clamp(23px,2.5vw,34px);max-width:1040px;margin:0 auto;line-height:1.3}
@@ -95,10 +95,16 @@ body,.journey,.connect,.company-strip,footer{background:var(--reading-tint)}
 .hero-v2 .hero-footer>p{background:transparent;padding:0}
 .hero-v2 .hero-years{margin-right:0}
 .course-sticky{background:var(--reading-tint)}
-.chapter-tags>span{border-color:#afc3cc}
-.chapter-tags .logo-pill,.chapter-tags .logo-amazon,.chapter-tags .provider-pill,.chapter-tags .flag-pill{border-color:#afc3cc}
+.chapter-tags>span{border-color:#b9b5a4}
+.chapter-tags .logo-pill,.chapter-tags .logo-amazon,.chapter-tags .provider-pill,.chapter-tags .flag-pill{border-color:#b9b5a4}
 @media(max-width:760px){.course-sticky{box-shadow:0 15px 20px var(--reading-tint)}.hero-v2 .hero-copy{padding:14px 0}.hero-v2 .hero-copy>p{font-size:24px}}
 
 /* Give the compass its own space below the left bank. */
 .compass{stroke:#304854;stroke-width:1.8;opacity:1}
 .compass text{fill:#304854;font-size:16px;font-weight:600}
+
+/* The supplied transparent wordmark replaces only the header monogram. */
+.site-header .header-wordmark{display:flex;align-items:center;flex-shrink:0;width:165px;height:60px;line-height:0}
+.header-wordmark>img{display:block;width:100%;height:auto;max-height:60px;object-fit:contain}
+@media(max-width:760px){.site-header .header-wordmark{width:104px;height:40px}.header-wordmark>img{max-height:40px}.site-header nav{gap:16px}.site-header{gap:12px}}
+@media(max-width:370px){.site-header .header-wordmark{width:88px}.site-header nav{gap:12px;font-size:13px}}
