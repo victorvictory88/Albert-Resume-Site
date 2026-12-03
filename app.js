@@ -281,7 +281,6 @@
       link.classList.toggle('active', i === active);
       if (i === active) link.setAttribute('aria-current', 'step'); else link.removeAttribute('aria-current');
     });
-    $('.course-current').textContent = ['Rowland AI', 'Meta', 'Tickr', 'Google, Japan & Korea', 'Google, eCommerce', 'P&G'][active];
     $('.course-progress > span').style.width = `${progress * 100}%`;
     const point = route.getPointAtLength(routeLength * progress);
     const before = route.getPointAtLength(Math.max(0, routeLength * progress - 2));

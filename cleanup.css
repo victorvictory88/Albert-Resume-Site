@@ -82,3 +82,19 @@ footer>a:last-child{font-size:14px}
 /* Restore the floral opening independently of the reading-area cleanup. */
 .floral-home .site-header{position:absolute;height:90px;max-width:none;margin:0}
 @media(max-width:760px){.floral-home .site-header{height:75px}}
+
+/* A pale river tint for reading, with a lighter floral opening. */
+:root{--paper:#f0f6f8;--reading-tint:#f0f6f8}
+body,.journey,.connect,.company-strip,footer{background:var(--reading-tint)}
+.floral-home .hero-scroll,.floral-home .hero-v2{background:#fff}
+.floral-home .hero-lettering{filter:brightness(1.18) saturate(.78)}
+.floral-home .hero-grain{display:none}
+.hero-v2 .hero-copy{display:block;padding:16px 0;background:transparent;border:0;border-radius:0;backdrop-filter:none;text-align:center}
+.hero-v2 .hero-copy>p{font-size:clamp(23px,2.5vw,34px);max-width:1040px;margin:0 auto;line-height:1.3}
+.hero-v2 .hero-footer{justify-content:space-between}
+.hero-v2 .hero-footer>p{background:transparent;padding:0}
+.hero-v2 .hero-years{margin-right:0}
+.course-sticky{background:var(--reading-tint)}
+.chapter-tags>span{border-color:#afc3cc}
+.chapter-tags .logo-pill,.chapter-tags .logo-amazon,.chapter-tags .provider-pill,.chapter-tags .flag-pill{border-color:#afc3cc}
+@media(max-width:760px){.course-sticky{box-shadow:0 15px 20px var(--reading-tint)}.hero-v2 .hero-copy{padding:14px 0}.hero-v2 .hero-copy>p{font-size:24px}}
