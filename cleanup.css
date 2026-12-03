@@ -84,7 +84,7 @@ footer>a:last-child{font-size:14px}
 @media(max-width:760px){.floral-home .site-header{height:75px}}
 
 /* A pale river tint for reading, with a lighter floral opening. */
-:root{--paper:#f0f6f8;--reading-tint:#f0f6f8}
+:root{--paper:#dcecf5;--reading-tint:#dcecf5;--line:#b8cfdc}
 body,.journey,.connect,.company-strip,footer{background:var(--reading-tint)}
 .floral-home .hero-scroll,.floral-home .hero-v2{background:#fff}
 .floral-home .hero-lettering{filter:brightness(1.18) saturate(.78)}
@@ -98,3 +98,7 @@ body,.journey,.connect,.company-strip,footer{background:var(--reading-tint)}
 .chapter-tags>span{border-color:#afc3cc}
 .chapter-tags .logo-pill,.chapter-tags .logo-amazon,.chapter-tags .provider-pill,.chapter-tags .flag-pill{border-color:#afc3cc}
 @media(max-width:760px){.course-sticky{box-shadow:0 15px 20px var(--reading-tint)}.hero-v2 .hero-copy{padding:14px 0}.hero-v2 .hero-copy>p{font-size:24px}}
+
+/* Give the compass its own space below the left bank. */
+.compass{stroke:#304854;stroke-width:1.8;opacity:1}
+.compass text{fill:#304854;font-size:16px;font-weight:600}
