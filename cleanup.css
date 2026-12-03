@@ -26,10 +26,10 @@ h2,.speaking-heading h3{font-family:Georgia,"Times New Roman",serif;font-style:n
 .role-highlights p{font-size:16px;line-height:1.75}
 .chapter-stat,.rowland-takeaway{border-left:0;padding-left:0}
 .chapter-stat>span{font-size:14px;line-height:1.5}
-.chapter-tags{gap:14px 20px;margin-top:24px}
-.chapter-tags>span{border:0;border-radius:0;padding:0;min-height:30px;font-size:14px;white-space:normal}
-.chapter-tags .logo-pill,.chapter-tags .logo-amazon,.chapter-tags .provider-pill,.chapter-tags .flag-pill{border:0;border-radius:0;background:transparent;padding:4px 0}
-.chapter-tags .logo-pill{margin-inline:3px}
+.chapter-tags{gap:9px;margin-top:24px}
+.chapter-tags>span{border:1px solid #b7c6c9;border-radius:999px;padding:7px 12px;min-height:34px;font-size:14px;white-space:normal}
+.chapter-tags .logo-pill,.chapter-tags .logo-amazon,.chapter-tags .provider-pill,.chapter-tags .flag-pill{border:1px solid #b7c6c9;border-radius:999px;background:transparent;padding:7px 12px;min-height:34px}
+.chapter-tags .logo-pill{margin-inline:0}
 .chapter-tags .logo-walmart{width:auto}
 .awards{border-color:var(--line)}
 .awards>p{font-size:14px;line-height:1.6;color:var(--ink)}
@@ -78,3 +78,7 @@ footer>a:last-child{font-size:14px}
  .beyond{margin-top:0;padding:55px 6%}.speaking-heading>p{font-size:16px}.reel-title{font-size:16px}.teaching-copy>p{font-size:17px}.teaching-details{grid-template-columns:1fr;gap:26px}.beyond-grid{padding-right:0}
  .connect{padding:65px 6% 55px}.connect>p{font-size:17px}.connect>p br{display:none}.contact-links{flex-wrap:wrap;gap:20px}.contact-links a,.contact-links button{font-size:16px}footer{padding:24px 6%;font-size:12px}footer>a:last-child{font-size:12px}
 }
+
+/* Restore the floral opening independently of the reading-area cleanup. */
+.floral-home .site-header{position:absolute;height:90px;max-width:none;margin:0}
+@media(max-width:760px){.floral-home .site-header{height:75px}}
